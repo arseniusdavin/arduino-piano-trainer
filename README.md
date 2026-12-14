@@ -20,6 +20,10 @@ Wire the level buttons to GND. Each group of keys shares one analog pin through 
 
 No extra libraries are needed.
 
+## Status
+
+I cleaned up the code for this repo. This version compiles, but it has not been tested on the real hardware since then.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
