@@ -1,6 +1,6 @@
 # Arduino Piano Trainer
 
-**iPiano** started in 2020 as my microcontroller course project at BINUS University, made with a classmate. This is the cleaned-up code.
+**iPiano** started in 2020 as my microcontroller course project at BINUS University, made with my classmate **Rheinnacya Ivanne**. This is the cleaned-up code.
 
 A 25-key piano for the Arduino Uno with a memory game. Play freely, or press a level button: the Arduino plays four notes and you repeat them. A green light means correct, red means wrong.
 
